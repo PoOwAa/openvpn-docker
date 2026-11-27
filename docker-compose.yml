@@ -62,9 +62,6 @@ services:
         - "traefik.http.routers.wg-easy.tls.certresolver=leresolver"
         - "traefik.http.routers.wg-easy.service=wg-easy"
         - "traefik.http.services.wg-easy.loadbalancer.server.port=51821"
-        - "traefik.http.routers.wg-easy.middlewares=wg-easy-auth"
-        - "traefik.http.middlewares.wg-easy-auth.basicauth.users=${VPN_ADMIN_AUTH}"
-        - "traefik.http.middlewares.wg-easy-auth.basicauth.removeheader=true"
 
 volumes:
   wg-easy-data:

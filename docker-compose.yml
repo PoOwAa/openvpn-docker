@@ -34,7 +34,7 @@ services:
 
       placement:
         constraints:
-          - node.id == ${VPN_NODE_ID}
+          - node.labels.role == manager
 
       resources:
         limits:
